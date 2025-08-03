@@ -7,8 +7,8 @@ const StudioFooterLogoSlot = () => (
     <Hyperlink destination="https://openedx.org" className="float-right">
       <Image
         width="120px"
-        alt="Powered by Open edX"
-        src="https://logos.openedx.org/open-edx-logo-tag.png"
+        alt="Powered by IIT Guwahati"
+        src="https://learn.iitglms.online/static/indigo/images/logo.4fee62dd1684.png"
       />
     </Hyperlink>
   </PluginSlot>
